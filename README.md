@@ -1,2 +1,4 @@
-# Mohamed-Mostafa111-LINQ-Assignment-1
-Assignment repo for assignment/1-18 (LINQ Assignment 1)
+NAME : MOHAMED MOSTAFA MOHAMED AHMMED
+GROUB: Widnesday 7PM
+
+## أنا اسف جدا مقدرتش اكمل بقية الاسايمنت لظروف شغلى
